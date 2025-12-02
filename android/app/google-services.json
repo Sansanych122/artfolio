@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "788478633995",
+    "project_id": "artfolio-a1c3f",
+    "storage_bucket": "artfolio-a1c3f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:788478633995:android:ad00e30d0d8994b2e9bf0e",
+        "android_client_info": {
+          "package_name": "com.example.art_gallery"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "788478633995-rlia6ohcdluqi9dab9fccnh2f0um3fpn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.art_gallery",
+            "certificate_hash": "bee5387430545b2936532edbc9f0a0ced8499628"
+          }
+        },
+        {
+          "client_id": "788478633995-2aom4aqki9ehttbnrfa81574hj5d7idb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJqUnBDKj6SBFjtdmRKr8R8-G9uwPCzks"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "788478633995-2aom4aqki9ehttbnrfa81574hj5d7idb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "788478633995-fr7oqb7ju9bc49rjvkmn6ke8ps2vjhik.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.artGallery"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
