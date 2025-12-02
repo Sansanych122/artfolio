@@ -1,1 +1,39 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"artfolio-a1c3f","appId":"1:788478633995:android:ad00e30d0d8994b2e9bf0e","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"artfolio-a1c3f","configurations":{"android":"1:788478633995:android:ad00e30d0d8994b2e9bf0e","ios":"1:788478633995:ios:f843f4c0baf2da26e9bf0e","macos":"1:788478633995:ios:f843f4c0baf2da26e9bf0e","web":"1:788478633995:web:da5fcec3510e9e4be9bf0e","windows":"1:788478633995:web:ef5f8f0d42e42b3fe9bf0e"}}}}}}
+{
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "artfolio-a1c3f",
+          "appId": "1:788478633995:android:ad00e30d0d8994b2e9bf0e",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "artfolio-a1c3f",
+          "configurations": {
+            "android": "1:788478633995:android:ad00e30d0d8994b2e9bf0e",
+            "ios": "1:788478633995:ios:f843f4c0baf2da26e9bf0e",
+            "macos": "1:788478633995:ios:f843f4c0baf2da26e9bf0e",
+            "web": "1:788478633995:web:da5fcec3510e9e4be9bf0e",
+            "windows": "1:788478633995:web:ef5f8f0d42e42b3fe9bf0e"
+          }
+        }
+      }
+    }
+  }
+}
